@@ -21,8 +21,8 @@ h1 span{display:block}
 .button:not(.primary):hover{border-color:var(--accent);color:var(--accent)}
 .primary{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 .primary:hover{background:var(--accent);border-color:var(--accent)}
-.portrait{width:min(100%,344px);justify-self:end}
-.portrait img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:9px;border:1px solid var(--line)}
+.portrait{width:min(100%,280px);justify-self:end}
+.portrait img{display:block;width:100%;height:auto;border-radius:9px;border:1px solid var(--line)}
 .portrait figcaption{color:var(--muted);font:.88rem/1.4 var(--mono);margin-top:10px}
 .section{border-top:1px solid var(--line);padding:clamp(38px,6vw,64px) 0}
 .section h2{font-size:clamp(2rem,4.6vw,3.35rem);font-weight:690;line-height:1.08;letter-spacing:-.055em;margin:7px 0 24px}
@@ -44,7 +44,7 @@ h1 span{display:block}
 footer{border-top:1px solid var(--line);padding:17px 0;color:var(--muted);font-size:.92rem}
 .skip{position:absolute;transform:translateY(-150%);padding:10px;background:var(--ink);color:var(--bg)}
 .skip:focus{transform:none}
-@media(max-width:730px){.wrap{width:calc(100% - 40px)}.hero,.projects,.details,.contact{grid-template-columns:minmax(0,1fr)}.hero{gap:26px}.portrait{justify-self:start;width:min(100%,290px)}header .wrap{min-height:58px}}
+@media(max-width:730px){.wrap{width:calc(100% - 40px)}.hero,.projects,.details,.contact{grid-template-columns:minmax(0,1fr)}.hero{gap:26px}.portrait{justify-self:start;width:min(100%,232px)}header .wrap{min-height:58px}}
 @media(max-width:370px){.wrap{width:calc(100% - 32px)}.contact-grid{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .skill-list{margin:9px 0 0}.skill-group{border-top:1px solid var(--line);padding:9px 0 11px}.skill-group dt{color:var(--accent);font:600 .82rem/1.45 var(--mono)}.skill-group dd{margin:0}.skill-group .pills{margin:7px 0 0}.interest-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px clamp(22px,5vw,50px)}.interest-list article{border-top:1px solid var(--line);padding-top:12px}.interest-list h3{font-size:1.1rem;line-height:1.25;margin-bottom:6px}.interest-list p,.off-code{color:var(--muted)}.off-code{margin-top:21px}.off-code strong{color:var(--ink)}.profile-link{display:inline-block;margin-top:7px;color:var(--accent);font-weight:650}#interests,#skills{scroll-margin-top:1.5rem}@media(max-width:640px){.interest-list{grid-template-columns:minmax(0,1fr)}}@media(max-width:380px){nav{gap:9px;font-size:.82rem}}
