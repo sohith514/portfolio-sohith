@@ -53,6 +53,32 @@ footer{border-top:1px solid var(--line);padding:17px 0;color:var(--muted);font-s
 @media(max-width:440px){header .wrap{gap:13px}nav{gap:8px 10px;font-size:.84rem}}
 .education-list{list-style:none;padding:0;margin:0;max-width:825px}.education-list li{display:flex;justify-content:space-between;align-items:flex-start;gap:12px 24px;border-top:1px solid var(--line);padding:15px 0}.education-list li:last-child{border-bottom:1px solid var(--line)}.education-list h3{font-size:1.12rem;line-height:1.27;margin-bottom:4px}.education-list p{color:var(--muted);font-size:.95rem}.education-date{white-space:nowrap;color:var(--accent);font-weight:600;font-size:.92rem}@media(max-width:540px){.education-list li{flex-direction:column;gap:5px}}
 .leetcode-activity{margin-top:25px;padding:18px;border:1px solid var(--line);border-radius:9px;background:var(--surface);max-width:860px}.leetcode-heading{display:flex;gap:4px 14px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}.leetcode-heading h3{font-size:1.16rem}.leetcode-heading p,.leetcode-snapshot figcaption{font-size:.88rem;color:var(--muted)}.leetcode-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:13px 0}.leetcode-stats div{display:flex;flex-direction:column-reverse;gap:0;padding:8px 10px;border-top:1px solid var(--line)}.leetcode-stats dt{font-size:.87rem;color:var(--muted)}.leetcode-stats dd{font-weight:700;font-size:clamp(1.16rem,3vw,1.7rem);margin:0}.leetcode-snapshot a{display:block}.leetcode-snapshot img{display:block;width:100%;height:auto;border-radius:5px}.leetcode-snapshot figcaption{margin-top:7px}@media(max-width:420px){.leetcode-activity{padding:11px}.leetcode-stats{gap:4px}.leetcode-stats div{padding-inline:3px}.leetcode-stats dt{font-size:.8rem}}
+
+@media(max-width:768px){
+ .wrap{width:calc(100% - clamp(16px,4vw,24px) - clamp(16px,4vw,24px))}
+ header .wrap,nav{min-width:0} nav{gap:0 11px} nav a{display:inline-flex;align-items:center;min-height:44px;padding-inline:2px;font-size:.93rem}
+ .logo{flex:0 0 auto;display:inline-flex;align-items:center;min-height:44px}
+}
+@media(max-width:580px){header .wrap{align-items:flex-start;flex-direction:column;gap:0;padding-block:4px 6px}}
+
+@media(min-width:641px) and (max-width:768px){
+ .hero{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:26px}
+ .portrait{justify-self:end;width:min(100%,220px)}
+ .projects,.details{grid-template-columns:repeat(2,minmax(0,1fr));gap:25px}
+}
+@media(max-width:640px){
+ .hero,.projects,.details,.contact{grid-template-columns:minmax(0,1fr)}
+ .hero>*,.projects>*,.details>*,.contact>*,.education-list li>div{min-width:0}
+ .hero{padding-block:34px;gap:26px} h1{font-size:clamp(2.35rem,9.5vw,3.7rem);margin-bottom:14px;letter-spacing:-.06em;overflow-wrap:break-word}
+ .lede{font-size:1rem} .portrait{justify-self:start;width:min(60vw,220px)}
+ .links .button{display:inline-flex;align-items:center;justify-content:center;min-height:44px}
+ .section{padding-block:34px} .section h2{margin-bottom:17px}
+ .contact-grid{grid-template-columns:minmax(0,1fr)} .education-date{white-space:normal}
+ .pills li,.profile-link{max-width:100%;overflow-wrap:anywhere}
+ .profile-link{display:inline-flex;align-items:center;min-height:44px}
+ .leetcode-stats{gap:7px}
+}
+@media(max-width:355px){.leetcode-stats{grid-template-columns:minmax(0,1fr)}.leetcode-stats div{flex-direction:row;justify-content:space-between;align-items:baseline;gap:8px}.leetcode-stats dd{flex-shrink:0}}
 </style>
 <a class="skip" href="#main">Skip to content</a><header><div class="wrap"><a class="logo" href="#" aria-label="Sohith Naidu home">SN.</a><nav aria-label="Main navigation"><a href="#work">Projects</a><a href="#about">About</a><a href="#interests">Interests</a><a href="#contact">Contact</a><a href="resume.html">Resume</a></nav></div></header>
 <main id="main" class="wrap"><section class="hero" aria-labelledby="intro"><div><p class="tag">Developer portfolio · Computer Science</p><h1 id="intro">Nimmala <span>Sohith Naidu</span></h1><p class="lede">I learn by building, and I like following a problem from the screen to the database until I understand it well enough to make the app easier to use.</p><div class="links"><a class="button primary" href="#work">View projects</a><a class="button" href="https://github.com/sohith514">GitHub</a></div></div>
